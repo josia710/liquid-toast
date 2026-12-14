@@ -1,0 +1,64 @@
+{
+  "name": "liquid-toast",
+  "version": "0.1.0",
+  "description": "Liquid-morph toast notifications: gooey SVG pills that spring into cards. Zero dependencies, works with plain JS, Alpine, Livewire or Laravel. Inspired by Sileo.",
+  "keywords": [
+    "toast",
+    "notifications",
+    "gooey",
+    "spring",
+    "animation",
+    "alpine",
+    "livewire",
+    "laravel",
+    "sileo"
+  ],
+  "license": "MIT",
+  "author": "Josia Minsi",
+  "type": "module",
+  "sideEffects": [
+    "*.css",
+    "./dist/liquid-toast.js"
+  ],
+  "main": "./dist/liquid-toast.esm.js",
+  "module": "./dist/liquid-toast.esm.js",
+  "types": "./dist/liquid-toast.d.ts",
+  "unpkg": "./dist/liquid-toast.js",
+  "jsdelivr": "./dist/liquid-toast.js",
+  "exports": {
+    ".": {
+      "types": "./dist/liquid-toast.d.ts",
+      "import": "./dist/liquid-toast.esm.js",
+      "default": "./dist/liquid-toast.esm.js"
+    },
+    "./browser": "./dist/liquid-toast.js",
+    "./style.css": "./dist/liquid-toast.css",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist/liquid-toast.js",
+    "dist/liquid-toast.esm.js",
+    "dist/liquid-toast.d.ts",
+    "dist/liquid-toast.css",
+    "LICENSE",
+    "NOTICE.md",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/josia710/liquid-toast.git"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test:browser": "node tests/browser/run.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.0"
+  },
+  "homepage": "https://github.com/josia710/liquid-toast#readme",
+  "bugs": {
+    "url": "https://github.com/josia710/liquid-toast/issues"
+  }
+}
